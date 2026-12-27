@@ -2,6 +2,18 @@ For Minecraft 1.21.1 with NeoForge, but should work with 1.21 as well. The entit
 
 Install from the [releases](https://github.com/lunanerdderg/MinecraftBoogieWoogie/releases/latest/).
 
+Vibraslap recipe:
+
+```
+[Plank      ][Iron ingot ][Iron ingot ]
+[            ][           ][Iron ingot ]
+[Ender pearl][Iron ingot ][           ]
+```
+
+![](assets/README-CRAFTING_RECIPE.png)
+
+Created with some help from [KaupenJoe](https://www.youtube.com/@ModdingByKaupenjoe)'s AMAZING [1.21.1 NeoForge tutorial series](https://www.youtube.com/playlist?list=PLKGarocXCE1G6CQOoiYdMVx-E1d9F_itF)! Please go check him out!
+
 <sub>_[(How version numbering works in all my programs.)](https://github.com/lunanerdderg/lunanerdderg.github.io/blob/main/version-numbering.md)_</sub> | 
 <sub>_[(My policy on A.I. in my programs.)](https://github.com/lunanerdderg/lunanerdderg.github.io/blob/main/ai-use-policy.txt)_</sub>
 
