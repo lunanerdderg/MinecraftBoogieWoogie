@@ -5,7 +5,7 @@ Install from the [releases](https://github.com/lunanerdderg/MinecraftBoogieWoogi
 Vibraslap recipe:
 
 ```
-[Plank      ][Iron ingot][Iron ingot]
+[Wood Plank ][Iron ingot][Iron ingot]
 [           ][          ][Iron ingot]
 [Ender pearl][Iron ingot][          ]
 ```
