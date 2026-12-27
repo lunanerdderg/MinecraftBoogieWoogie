@@ -6,7 +6,7 @@ Vibraslap recipe:
 
 ```
 [Plank      ][Iron ingot ][Iron ingot ]
-[            ][           ][Iron ingot ]
+[           ][          ][Iron ingot ]
 [Ender pearl][Iron ingot ][           ]
 ```
 
